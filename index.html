@@ -1,0 +1,455 @@
+<!DOCTYPE html>>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Dear Hasrat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #09070c;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #f2a9c4;
+    --purple: #c8b4ed;
+    --muted: #b9aeb8;
+}
+
+.glow {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(130px);
+    opacity: .17;
+    z-index: -1;
+}
+
+.g1 {
+    background: #c64d82;
+    top: -200px;
+    left: -150px;
+}
+
+.g2 {
+    background: #7856b5;
+    right: -200px;
+    top: 40%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1080px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ffffff22;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.logo {
+    color: var(--pink);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 10px;
+}
+
+.kicker {
+    color: var(--pink);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(75px, 15vw, 160px);
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--pink);
+}
+
+.subtitle {
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: var(--pink);
+    margin: 30px auto;
+}
+
+.hero p {
+    max-width: 480px;
+    line-height: 1.8;
+    margin: auto;
+    color: #d5cbd3;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 16px 25px;
+    border: none;
+    background: linear-gradient(110deg, #f0a6c1, #d1b8ed);
+    color: #21131d;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px #d78bb555;
+}
+
+/* GALLERY */
+
+.section {
+    padding: 75px 0;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 60px);
+    margin: 15px 0 30px;
+}
+
+.section h2 span {
+    color: var(--pink);
+}
+
+.small-heading {
+    color: var(--pink);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #ffffff22;
+    background: #17121a;
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.caption {
+    position: absolute;
+    bottom: 15px;
+    left: 12px;
+    font-size: 12px;
+    z-index: 2;
+}
+
+/* LETTER */
+
+.note {
+    margin: 70px 0;
+    padding: 50px;
+    border: 1px solid #f2a9c455;
+    background: linear-gradient(135deg, #f2a9c411, #c8b4ed11);
+}
+
+.note h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.note h2 span {
+    color: var(--pink);
+}
+
+.note p {
+    color: #d8cfd6;
+    line-height: 2;
+    margin-top: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.sign {
+    color: var(--pink) !important;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    border-top: 1px solid #ffffff22;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 800px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card img {
+        height: 300px;
+    }
+}
+
+@media(max-width: 480px) {
+    .gallery {
+        gap: 8px;
+    }
+
+    .card img {
+        height: 230px;
+    }
+
+    .note {
+        padding: 25px;
+    }
+
+    nav {
+        font-size: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+
+<div class="container">
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">✦ A PERSONAL PRODUCTION</div>
+    <div>HASRAT / BIRTHDAY EDITION</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div>
+
+        <div class="kicker">
+            A LITTLE UNIVERSE, MADE FOR YOU
+        </div>
+
+        <h1>Hasrat<span>.</span></h1>
+
+        <div class="subtitle">
+            THE BIRTHDAY GIRL · THE ORIGINAL
+        </div>
+
+        <div class="line"></div>
+
+        <p>
+            Some people make memories.
+            Some people become the reason
+            you smile when you remember them like when you remember me..
+            This little corner of the internet is for you.
+        </p>
+
+        <button class="btn" onclick="showMemories()">
+            ENTER YOUR BIRTHDAY WORLD ↗
+        </button>
+
+    </div>
+</header>
+
+<!-- PHOTO GALLERY -->
+
+<section class="section" id="memories">
+
+    <div class="small-heading">
+        01 — THE MEMORY ARCHIVE
+    </div>
+
+    <h2>
+        Little moments.<br>
+        <span>Big meaning.</span>
+    </h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="Hasrat-01.jpg" alt="Memory 1">
+            <div class="caption">MEMORY ONE ♡</div>
+        </div>
+
+
+
+        <div class="card">
+            <img src="Hasrat-01.jpg" alt="Memory 4">
+            <div class="caption">MEMORY two ♡</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PERSONAL LETTER -->
+
+<section class="note">
+
+    <div class="small-heading">
+        02 — A MESSAGE THAT'S ALL YOURS
+    </div>
+
+    <div id="locked">
+
+        <h2>
+            A note is waiting<br>
+            for <span>you.</span>
+        </h2>
+
+        <p>
+            Not every surprise needs a big reveal.
+            Sometimes a few honest words mean the most.
+        </p>
+
+        <button class="btn" onclick="openLetter()">
+            OPEN YOUR LITTLE LETTER ♡
+        </button>
+
+    </div>
+
+    <div id="letter" class="hidden">
+
+        <h2>
+            Happy Birthday,<br>
+            <span>Hasrat! ♡</span>
+        </h2>
+
+        <p>
+            Not everyone gets a person like you
+            in their story. I got lucky.And also you got lucky.
+        </p>
+
+        <p>
+            May this new chapter bring you happiness
+            that stays, laughter, unexpected wins,
+            peaceful days and beautiful memories.
+        </p>
+
+        <p>
+            Thank you for being you, for all the
+            little moments, and for being a person
+            I can call my friend.
+        </p>
+
+        <p>
+            Keep shining in your own way.
+            You're not a copy, not a version,
+            not replaceable. You're the original.
+        </p>
+
+        <p class="sign">
+            Love you loads. Stay legendary. ♡<br> by Sadia 
+        </p>
+
+    </div>
+
+</section>
+
+<!-- END -->
+
+<footer>
+    MADE WITH LOVE, CODE & LOTS OF FRIENDSHIP hope so you like it.
+    <br><br>
+    HASRAT.EXE
+</footer>
+
+</div>
+
+<script>
+
+// Scroll to memories
+
+function showMemories() {
+
+    document.getElementById("memories")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+// Open birthday letter
+
+function openLetter() {
+
+    document.getElementById("locked")
+    .classList.add("hidden");
+
+    document.getElementById("letter")
+    .classList.remove("hidden");
+
+}
+
+</script>
+
+</body>
+</html>
